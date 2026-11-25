@@ -1,6 +1,6 @@
 # Open Work
 
-Summary of [docs/todo/README.md](https://github.com/AardeYamz/v3.yannislam.org/blob/main/docs/todo/README.md), in the order to pick items up. One PR per item, with a `docs/changes/` entry for each. This page is a snapshot (status as of 2026-11-22); the repo file is current.
+Summary of [docs/todo/README.md](https://github.com/AardeYamz/v3.yannislam.org/blob/main/docs/todo/README.md), in the order to pick items up. One PR per item, with a `docs/changes/` entry for each. Edit this page in the repo's `wiki/` folder, not in the wiki, and keep it in step with that file (status as of 2026-11-25).
 
 1. **[security-review](https://github.com/AardeYamz/v3.yannislam.org/blob/main/docs/todo/security-review.md)**: several findings shipped. Open: branch protection on `main`, then `gh pr merge --auto` in `dependabot-auto-merge.yml` instead of the polling loop.
 2. **[code-review-optimization](https://github.com/AardeYamz/v3.yannislam.org/blob/main/docs/todo/code-review-optimization.md)**: most items done. Open: #5 and #16 (header scroll performance), #6 and #15 (work-history carousel and template), #12 (`@angular/animations` to CSS).
